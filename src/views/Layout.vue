@@ -13,6 +13,7 @@ import { useSettingStore } from "@/stores/settings"
 const chatStore = useChatStore()
 const settingStore = useSettingStore()
 const main = ('主分支')
+const maintwo = ('主分支2')
 //导出聊天信息
 const currentMessages = computed(() => chatStore.currentMessages)
 const isLoading = computed(() => chatStore.isLoading)
